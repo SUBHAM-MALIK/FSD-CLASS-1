@@ -1,4 +1,5 @@
 function register(){
+    
     console.log("register here");
 }
 function Login(){
